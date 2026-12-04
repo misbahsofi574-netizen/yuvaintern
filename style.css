@@ -236,3 +236,79 @@ footer {
         width: 100%;
     }
 }
+
+
+
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #121c24;
+    color: #f1f1f1;
+}
+
+body.dark-mode header {
+    background: #101820;
+    color: white;
+}
+
+body.dark-mode nav {
+    background-color: #172c38;
+}
+
+body.dark-mode section {
+    background-color: #1e303c;
+    color: white;
+}
+
+body.dark-mode h2,
+body.dark-mode .card h3 {
+    color: #a9dce8;
+}
+
+body.dark-mode .card {
+    background-color: #243945;
+    border-color: #405966;
+}
+
+body.dark-mode footer {
+    background-color: #101820;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #243945;
+    color: white;
+    border-color: #526b78;
+}
+
+/* EMAIL ERROR MESSAGE */
+
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* BACK TO TOP BUTTON */
+
+.back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 100;
+    padding: 12px 18px;
+    border-radius: 25px;
+    background-color: #24566b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.back-to-top.show {
+    display: block;
+}
+
+.back-to-top:hover {
+    background-color: #183b4e;
+}
